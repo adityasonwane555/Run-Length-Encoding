@@ -16,7 +16,7 @@ Output: a4b3c2
 
 Use g++ to compile:
 ```
-g++ -std=c++17 -Wall -Wextra bytepress.cpp -o bytepress
+g++ -std=c++17 -Wall -Wextra compressor.cpp -o compressor
 ```
 ## Run
 
